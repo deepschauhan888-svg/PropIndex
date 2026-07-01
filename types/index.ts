@@ -28,3 +28,12 @@ export interface NationalMetric {
 }
 
 export type CameraStage = "orbit" | "approach" | "surface";
+
+/**
+ * Hover context value shared between the R3F canvas and DOM components.
+ * The city id that is currently under the pointer, or null when idle.
+ */
+export interface HoverContextValue {
+  hoveredCityId: string | null;
+  setHoveredCityId: (id: string | null) => void;
+}
